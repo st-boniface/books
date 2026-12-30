@@ -2,6 +2,8 @@
 
 A local-first Expo app for keeping a personal reading library without storing the contents of the books themselves.
 
+![Books in the browser](docs/preview.jpg)
+
 ## MVP contract
 
 - Scan an ISBN-13/EAN-13 barcode with `expo-camera`, or enter ISBN-10/13 manually.
@@ -14,12 +16,10 @@ A local-first Expo app for keeping a personal reading library without storing th
 - Continue to work when metadata lookup is unavailable; online data is enrichment, not ownership of the library.
 - Store book metadata and user-authored annotations only. Do not download or retain ebook/full-text content.
 
-## Example-app boundary
-
-This app is a standalone consumer of the Expo foundation. Store-release scaffolding and fleet release machinery remain owned by `expo-template`; this repository owns the concrete app behavior and its tests.
-
-## Local checks
+## Development
 
 ```sh
-bun run verify
+bun install
+bun run start   # Expo development server
+bun run verify  # tests, type check and web build
 ```
